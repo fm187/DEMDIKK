@@ -4,8 +4,8 @@
 
 <div class="card">
     <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
-        <span>Liste des sections</span>
-        <a href="/admin/sections/create" class="btn btn-vert">+ Ajouter une section</a>
+        <span><i class="fas fa-money-bill-1"></i>Liste des sections</span>
+        <a href="/admin/sections/create" class="btn btn-vert"><i class="fas fa-plus"></i> Ajouter une section</a>
     </div>
 
     <table>
@@ -35,13 +35,13 @@
                 </td>
                 <td style="display:flex;gap:8px">
                     <a href="/admin/sections/{{ $section->id }}/edit" class="btn btn-outline">
-                         Modifier
+                        <i class="fas fa-edit"></i> Modifier
                     </a>
                     <form method="POST" action="/admin/sections/{{ $section->id }}"
                           onsubmit="return confirm('Supprimer cette section ?')">
                         @csrf
                         @method('DELETE')
-                        <button type="submit" class="btn btn-rouge">Supprimer</button>
+                        <button type="submit" class="btn btn-rouge"><i class="fas fa-trash"></i>Supprimer</button>
                     </form>
                 </td>
             </tr>

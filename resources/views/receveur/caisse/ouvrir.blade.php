@@ -5,14 +5,14 @@
 <div class="card" style="max-width:500px;margin:40px auto">
     <div class="card-title"> Ouvrir ma caisse</div>
     <p style="font-size:13px;color:#666;margin-bottom:20px">
-        Précisez votre section et votre fonds de départ.
+        <i class="fas fa-money-bill-1"></i>Précisez votre section et votre fonds de départ.
     </p>
 
     <form method="POST" action="/receveur/caisse/ouvrir">
         @csrf
 
         <div class="form-group">
-            <label>Votre section</label>
+            <label><i class="fas fa-money-bill-1"></i>Votre section</label>
             <select name="section_id" style="width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:6px;font-size:13px">
                 <option value="">-- Choisir une section --</option>
                 @foreach($sections as $section)

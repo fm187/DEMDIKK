@@ -3,7 +3,7 @@
 @section('content')
 
 <div class="card" style="max-width:500px">
-    <div class="card-title"> Ajouter une ligne</div>
+    <div class="card-title"> <i class="fas fa-plus"></i> Ajouter une ligne</div>
 
     <form method="POST" action="/admin/lignes">
         @csrf

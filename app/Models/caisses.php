@@ -10,7 +10,7 @@ class caisses extends Model
 
     protected $fillable = [
         'user_id',
-        'section_id',       // ← ajouter
+        'section_id',      
         'montant_ouverture',
         'montant_cloture',
         'net',

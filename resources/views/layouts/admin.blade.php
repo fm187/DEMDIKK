@@ -6,6 +6,7 @@
     <title>@yield('title', 'Admin — DEMDIKK')</title>
     <link rel="icon" href="{{ asset('favicon.ico') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
@@ -78,35 +79,35 @@
 <aside class="sidebar">
     <div class="sidebar-logo">
         <img src="{{ asset('images/logo.png') }}" alt="Logo" onerror="this.style.display='none'">
-        <span>DEMDIKK</span>
+        <span><i class="fas fa-bus"></i>DEMDIKK</span>
     </div>
     <nav class="sidebar-menu">
         <div class="menu-label">Général</div>
         <a href="/admin/dashboard" class="{{ request()->is('admin/dashboard') ? 'active' : '' }}">
-             Dashboard
+             <i class="fas fa-chart-bar"></i> Dashboard
         </a>
         <div class="menu-label">Gestion</div>
         <a href="/admin/vehicules" class="{{ request()->is('admin/vehicules*') ? 'active' : '' }}">
-             Véhicules
+             <i class="fas fa-bus"></i> Véhicules
         </a>
         <a href="/admin/lignes" class="{{ request()->is('admin/lignes*') ? 'active' : '' }}">
-             Lignes
+             <i class="fas fa-road"></i> Lignes
         </a>
         <a href="/admin/sections" class="{{ request()->is('admin/sections*') ? 'active' : '' }}">
-             Sections
+             <i class="fas fa-money-bill-1"></i> Sections
         </a>
         <div class="menu-label">Utilisateurs</div>
         <a href="/admin/receveurs" class="{{ request()->is('admin/receveurs*') ? 'active' : '' }}">
-             Receveurs
+             <i class="fas fa-user"></i> Receveurs
         </a>
         <a href="/admin/rapports" class="{{ request()->is('admin/rapports*') ? 'active' : '' }}">
-    Rapports
+    <i class="fas fa-chart-bar"></i> Rapports
 </a>
     </nav>
     <div class="sidebar-footer">
         <form method="POST" action="/logout">
             @csrf
-            <button type="submit"> Déconnexion</button>
+            <button type="submit"> <i class="fas fa-sign-out-alt"></i> Déconnexion</button>
         </form>
     </div>
 </aside>

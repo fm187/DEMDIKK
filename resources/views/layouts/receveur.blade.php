@@ -6,6 +6,7 @@
     <title>@yield('title', 'Espace Receveur')</title>
     <link rel="icon" href="{{ asset('favicon.ico') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root { --vert: #00853F; --jaune: #FDEF42; --rouge: #E31B23; }
@@ -81,7 +82,7 @@
         <span class="navbar-user"> {{ auth()->user()->name }}</span>
         <form method="POST" action="/logout">
             @csrf
-            <button type="submit">Déconnexion</button>
+            <button type="submit"> <i class="fas fa-sign-out-alt"></i>Déconnexion</button>
         </form>
     </div>
 </nav>

@@ -3,7 +3,7 @@
 @section('content')
 
 <div class="card" style="max-width:500px">
-    <div class="card-title"> Ajouter un véhicule</div>
+    <div class="card-title"> <i class="fas fa-plus"></i> Ajouter un véhicule</div>
 
     <form method="POST" action="/admin/vehicules">
         @csrf

@@ -3,7 +3,7 @@
 @section('content')
 
 <div class="card" style="max-width:500px">
-    <div class="card-title">Créer un compte receveur</div>
+    <div class="card-title"><i class="fas fa-plus"></i> Créer un compte receveur</div>
 
     @if(session('success'))
         <div style="background:#E8F5EE;border-left:3px solid #00853F;padding:12px 16px;border-radius:0 6px 6px 0;margin-bottom:16px;font-size:13px;color:#00853F">

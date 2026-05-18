@@ -3,7 +3,7 @@
 @section('content')
 
 <div class="card" style="max-width:500px">
-    <div class="card-title"> Modifier la ligne</div>
+    <div class="card-title"><i class="fas fa-edit"></i> Modifier la ligne</div>
 
     <form method="POST" action="/admin/lignes/{{ $lignes->id }}">
         @csrf

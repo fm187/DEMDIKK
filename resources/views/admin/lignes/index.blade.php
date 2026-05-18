@@ -4,8 +4,8 @@
 
 <div class="card">
     <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
-        <span>Liste des lignes</span>
-        <a href="/admin/lignes/create" class="btn btn-vert">+ Ajouter une ligne</a>
+        <span><i class="fas fa-road"></i>Liste des lignes</span>
+        <a href="/admin/lignes/create" class="btn btn-vert"><i class="fas fa-plus"></i> Ajouter une ligne</a>
     </div>
 
     <table>
@@ -39,13 +39,13 @@
                 </td>
                 <td style="display:flex;gap:8px">
                     <a href="/admin/lignes/{{ $ligne->id }}/edit" class="btn btn-outline">
-                         Modifier
+                         <i class="fas fa-edit"></i>Modifier
                     </a>
                     <form method="POST" action="/admin/lignes/{{ $ligne->id }}"
                           onsubmit="return confirm('Supprimer cette ligne ?')">
                         @csrf
                         @method('DELETE')
-                        <button type="submit" class="btn btn-rouge"> Supprimer</button>
+                        <button type="submit" class="btn btn-rouge"> <i class="fas fa-trash"></i>Supprimer</button>
                     </form>
                 </td>
             </tr>

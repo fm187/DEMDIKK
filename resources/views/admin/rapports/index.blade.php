@@ -6,15 +6,15 @@
 <div style="display:flex;gap:8px;margin-bottom:20px">
     <a href="/admin/rapports?periode=jour"
        class="btn {{ $periode === 'jour' ? 'btn-vert' : 'btn-outline' }}">
-         Aujourd'hui
+         <i class="fas fa-calendar"></i> Aujourd'hui
     </a>
     <a href="/admin/rapports?periode=semaine"
        class="btn {{ $periode === 'semaine' ? 'btn-vert' : 'btn-outline' }}">
-         Cette semaine
+         <i class="fas fa-calendar"></i> Cette semaine
     </a>
     <a href="/admin/rapports?periode=mois"
        class="btn {{ $periode === 'mois' ? 'btn-vert' : 'btn-outline' }}">
-        Ce mois
+        <i class="fas fa-calendar"></i> Ce mois
     </a>
 </div>
 
@@ -47,7 +47,7 @@
     <!-- Header ligne -->
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #f0f0f0">
         <div>
-            <div style="font-size:15px;font-weight:600">🗺️ {{ $ligne->nom }}</div>
+            <div style="font-size:15px;font-weight:600"><i class="fas fa-map-marker-alt"></i> {{ $ligne->nom }}</div>
             <div style="font-size:12px;color:#888;margin-top:2px">
                 {{ $ligne->ville_depart }} → {{ $ligne->ville_arrivee }}
             </div>

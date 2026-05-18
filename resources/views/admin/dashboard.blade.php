@@ -6,15 +6,15 @@
 <div style="display:flex;gap:8px;margin-bottom:20px">
     <a href="/admin/dashboard?periode=jour"
        class="btn {{ $periode === 'jour' ? 'btn-vert' : 'btn-outline' }}">
-         Aujourd'hui
+         <i class="fas fa-calendar"></i> Aujourd'hui
     </a>
     <a href="/admin/dashboard?periode=semaine"
        class="btn {{ $periode === 'semaine' ? 'btn-vert' : 'btn-outline' }}">
-        Cette semaine
+        <i class="fas fa-calendar"></i> Cette semaine
     </a>
     <a href="/admin/dashboard?periode=mois"
        class="btn {{ $periode === 'mois' ? 'btn-vert' : 'btn-outline' }}">
-         Ce mois
+        <i class="fas fa-calendar"></i> Ce mois
     </a>
 </div>
 

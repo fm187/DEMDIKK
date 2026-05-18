@@ -129,7 +129,7 @@
               onsubmit="return confirm('Clôturer la caisse ? Cette action est irréversible.')">
             @csrf
             <button type="submit" class="btn btn-rouge">
-                 Clôturer ma caisse
+                 <i class="fas fa-lock"></i>Clôturer ma caisse
             </button>
         </form>
     </div>
@@ -140,7 +140,7 @@
     <div style="font-size:32px;margin-bottom:12px"></div>
     <div style="font-size:14px">Aucune caisse aujourd'hui</div>
     <a href="/receveur/caisse/ouvrir" class="btn btn-vert" style="margin-top:16px;display:inline-block">
-        Ouvrir une caisse
+        <i class="fas fa-plus"></i> Ouvrir une caisse
     </a>
 </div>
 @endforelse

@@ -4,8 +4,8 @@
 
 <div class="card">
     <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
-        <span>Liste des receveurs</span>
-        <a href="/admin/receveurs/create" class="btn btn-vert">+ Ajouter un receveur</a>
+        <span><i class="fas fa-user"></i>Liste des receveurs</span>
+        <a href="/admin/receveurs/create" class="btn btn-vert"><i class="fas fa-plus"></i> Ajouter un receveur</a>
     </div>
 
     <table>
@@ -47,7 +47,7 @@
                           onsubmit="return confirm('Supprimer ce receveur ?')">
                         @csrf
                         @method('DELETE')
-                        <button type="submit" class="btn btn-rouge"> Supprimer</button>
+                        <button type="submit" class="btn btn-rouge"> <i class="fas fa-trash"></i> Supprimer</button>
                     </form>
                 </td>
             </tr>
